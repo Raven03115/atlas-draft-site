@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — LOL Advisor</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand">LOL <b>Advisor</b></div>
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="./index.html">首頁</a>
+          <a href="./privacy.html">隱私權政策</a>
+          <a href="./terms.html">服務條款</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <span class="pill">Privacy Policy / 隱私權政策</span>
+        <h1>LOL Advisor 隱私權政策</h1>
+        <p class="subtitle">最後更新：2026-12-14</p>
+      </section>
+
+      <section class="legal-box">
+        <h2>1. 資料蒐集範圍（Data We Do and Do Not Collect）</h2>
+        <ul>
+          <li><strong>不蒐集 Riot 帳號密碼：</strong>本軟體絕不要求輸入、亦不會儲存任何 Riot 帳號密碼或登入憑證。</li>
+          <li><strong>不追蹤匿名對局玩家：</strong>連線本機遊戲客戶端（LCU）時，僅讀取當前對戰階段、已選英雄 ID、禁用英雄 ID 與自身分配位置，所有隊友及對手之 Summoner ID、PUUID 與玩家名稱皆於本機即時丟棄，不寫入磁碟亦不上傳。</li>
+          <li><strong>本機偏好與草稿：</strong>地區、積分模式、牌位篩選、常用英雄標記與賽前草稿僅儲存於使用者本機電腦（Windows 使用者資料目錄）。</li>
+          <li><strong>個人 API 金鑰（僅限個人測試模式）：</strong>若使用者自行輸入個人 Riot API Key，僅透過 Windows DPAPI（Electron <code>safeStorage</code>）加密存於本機，且僅用於向官方 <code>*.api.riotgames.com</code> 端點發出請求。</li>
+        </ul>
+      </section>
+
+      <section class="legal-box">
+        <h2>2. 公開統計與第三方分享（Aggregated Statistics &amp; Third-Party Sharing）</h2>
+        <p>
+          區域與全球版本統計皆由經授權之 Riot Match-v5 對戰去重彙總產生，僅保留英雄／對位／搭配層級的匿名統計數字（場次與勝場數），不包含任何個人可識別資訊。本軟體不販售資料，亦不接入任何第三方廣告追蹤器。
+        </p>
+      </section>
+
+      <section class="legal-box">
+        <h2>3. 聯絡方式（Contact）</h2>
+        <p>
+          若對本隱私權政策或資料處理有任何疑問，請透過 GitHub Issues（<a href="https://github.com/Raven03115/lol-advisor-site/issues">lol-advisor-site/issues</a>）或信箱 <code>70535765+Raven03115@users.noreply.github.com</code> 聯繫。
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-links">
+          <a href="./index.html">首頁 Home</a>
+          <a href="./terms.html">服務條款 Terms of Service</a>
+        </div>
+        <p>
+          LOL Advisor isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

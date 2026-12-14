@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOL Advisor — Windows League of Legends Draft &amp; Matchup Companion</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand">LOL <b>Advisor</b></div>
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#features">功能特色</a>
+          <a href="#compliance">合規原則</a>
+          <a href="./privacy.html">隱私權政策 (Privacy)</a>
+          <a href="./terms.html">服務條款 (Terms)</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <span class="pill">Windows x64 免費桌面工具 · Summoner's Rift Ranked Solo/Duo &amp; Flex</span>
+        <h1>LOL Advisor — 情境感知選角、出裝與對線攻略助手</h1>
+        <p class="subtitle">
+          結合 Riot Games 官方 Data Dragon 繁體中文素材與 Match-v5 分區統計，在賽前選角與離線演練階段提供多流派六格出裝、4×18 技能加點、OP→C 版本 Tier 榜與機制導向對線致勝攻略。
+        </p>
+        <p class="subtitle">
+          <strong>For Riot Reviewer:</strong> LOL Advisor is a free, pre-match draft &amp; strategy desktop companion for League of Legends. It preserves player agency with explainable multi-option recommendations, never automates champion picks/locks, never reads game memory, and never provides live in-game tactical commands.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="https://github.com/Raven03115/lol-advisor-site/releases">下載 Windows 可攜版（GitHub Releases）</a>
+          <a class="btn" href="./privacy.html">查看隱私權政策</a>
+          <a class="btn" href="./terms.html">查看服務條款</a>
+        </div>
+      </section>
+
+      <section id="features" class="grid">
+        <article class="card">
+          <h3>情境感知選角與禁用建議</h3>
+          <p>
+            依我方與敵方陣容傷害結構（物理／魔法）、前排坦度、硬控場與突進威脅，評估全分路候選英雄與禁用目標；支援個人熟練標記與多路搖擺提示，提供多個有理由的選項而非替玩家鎖角。
+          </p>
+        </article>
+        <article class="card">
+          <h3>多流派六格出裝與 4×18 技能矩陣</h3>
+          <p>
+            依對位、敵方回復／爆發／防禦情境切換多套完整六格流派路線，內建裝備互斥群組檢查、起手與鞋子比較、懸停屬性圖示，以及合法 1–18 級水平技能升級矩陣。
+          </p>
+        </article>
+        <article class="card">
+          <h3>深度對位致勝攻略與離線演練</h3>
+          <p>
+            整合基石符文、召喚師技能與官方 16.24+ 技能冷卻機制，清楚列出致勝條件、分階段對線教學、關鍵冷卻窗口與團戰目標優先序；並支援離線情境假設與單次命中傷害試算。
+          </p>
+        </article>
+        <article class="card">
+          <h3>分區與全球（GLOBAL）真實統計分析</h3>
+          <p>
+            嚴格隔離伺服器地區、積分模式（單雙 420 / 彈性 440）、牌位與遊戲版本，採用經驗貝氏收縮與 Wilson 95% 信賴區間呈現 OP→C 分組 Tier 榜、對位與整團勝率參考。
+          </p>
+        </article>
+      </section>
+
+      <section id="compliance" class="legal-box">
+        <h2>Riot Games 合規與安全邊界（Compliance &amp; Architecture）</h2>
+        <ul>
+          <li><span class="tag-green">免費開放：</span>本工具提供完整免費版本，無付費牆、無賭博或第三方廣告注入。</li>
+          <li><span class="tag-green">保護匿名玩家：</span>選角連線僅讀取英雄 ID、分路與禁用資訊，不讀取、不顯示亦不儲存任何隊友或敵人的帳號名稱、PUUID 或 Summoner ID。</li>
+          <li><span class="tag-green">金鑰安全隔離：</span>公開版本之 Riot Production API Key 僅存放於後端統計彙總伺服器，絕不內嵌於桌面安裝包；本機個人模式則以 Windows DPAPI 加密保存。</li>
+          <li><span class="tag-gold">不自動化對戰與鎖角：</span>不讀取遊戲記憶體、不竄改遊戲檔案、不自動選角或鎖定英雄，亦不於對戰進行中追蹤敵方冷卻或下達即時操作指令。</li>
+        </ul>
+      </section>
+
+      <section id="download" class="legal-box">
+        <h2>下載與聯絡（Official Distribution）</h2>
+        <p>
+          官方靜態網站：<a href="https://raven03115.github.io/lol-advisor-site/">https://raven03115.github.io/lol-advisor-site/</a><br />
+          Windows 可攜版下載：<a href="https://github.com/Raven03115/lol-advisor-site/releases">https://github.com/Raven03115/lol-advisor-site/releases</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-links">
+          <a href="./index.html">首頁 Home</a>
+          <a href="./privacy.html">隱私權政策 Privacy Policy</a>
+          <a href="./terms.html">服務條款 Terms of Service</a>
+          <span>Contact: 70535765+Raven03115@users.noreply.github.com</span>
+        </div>
+        <p>
+          LOL Advisor isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
