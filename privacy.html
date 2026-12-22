@@ -22,15 +22,15 @@
       <section class="hero">
         <span class="pill">Privacy Policy / 隱私權政策</span>
         <h1>LOL Advisor 隱私權政策</h1>
-        <p class="subtitle">最後更新：2026-12-14</p>
+        <p class="subtitle">最後更新：2026-12-23</p>
       </section>
 
       <section class="legal-box">
         <h2>1. 資料蒐集範圍（Data We Do and Do Not Collect）</h2>
         <ul>
           <li><strong>不蒐集 Riot 帳號密碼：</strong>本軟體絕不要求輸入、亦不會儲存任何 Riot 帳號密碼或登入憑證。</li>
-          <li><strong>不追蹤匿名對局玩家：</strong>連線本機遊戲客戶端（LCU）時，僅讀取當前對戰階段、已選英雄 ID、禁用英雄 ID 與自身分配位置，所有隊友及對手之 Summoner ID、PUUID 與玩家名稱皆於本機即時丟棄，不寫入磁碟亦不上傳。</li>
-          <li><strong>本機偏好與草稿：</strong>地區、積分模式、牌位篩選、常用英雄標記與賽前草稿僅儲存於使用者本機電腦（Windows 使用者資料目錄）。</li>
+          <li><strong>不追蹤匿名對局玩家：</strong>連線本機遊戲客戶端（LCU）時，僅讀取當前對戰階段、已選英雄 ID、板凳英雄 ID、禁用英雄 ID 與自身分配位置；所有隊友及對手之 Summoner ID、PUUID 與玩家名稱皆於本機即時丟棄，不寫入磁碟亦不上傳。唯一讀取之身分為使用者本機已登入之自身 Riot ID（<code>GET /lol-summoner/v1/current-summoner</code>），僅供自動同步個人歷史戰績。</li>
+          <li><strong>本機偏好、草稿與賽後復盤：</strong>地區、模式（單雙 420 / 彈性 440 / ARAM 450 / 大混戰 2400）、牌位篩選、常用英雄標記、賽前草稿與使用者主動查詢之本人 Match-v5 戰績／時間軸快取皆僅儲存於使用者本機電腦（Windows 使用者資料目錄）。</li>
           <li><strong>個人 API 金鑰（僅限個人測試模式）：</strong>若使用者自行輸入個人 Riot API Key，僅透過 Windows DPAPI（Electron <code>safeStorage</code>）加密存於本機，且僅用於向官方 <code>*.api.riotgames.com</code> 端點發出請求。</li>
         </ul>
       </section>
