@@ -89,10 +89,10 @@
 
           <p class="hero-lead reveal reveal-delay-2">
             <span data-i18n-zh>
-              專為《英雄聯盟》打造的極簡本機賽前策略工作台。整合全 173 名英雄機制、專屬連招、六格多流派出裝、官方版本改動，以及隨機單中官方平衡係數與大混戰 244 項增幅四維度評估——零廣告、零雲端延遲，決策權始終在你手中。
+              專為《英雄聯盟》打造的極簡賽前策略工作台。從陣容搭配、對位攻略、多流派出裝到 ARAM 平衡與大混戰增幅選擇，幫你在進場前快速看清重點——乾淨、快速、沒有干擾。
             </span>
             <span data-i18n-en>
-              A minimalist local pre-match strategy workbench for League of Legends. Unifying 173-champion mechanics, illustrated combos, multi-playstyle builds, official patch notes, ARAM balance modifiers, and a 4-way Mayhem augment engine—zero ads, zero cloud latency, full player agency.
+              A minimalist pre-match strategy workbench for League of Legends. From team comps, lane matchups, and multi-playstyle builds to ARAM balance and Mayhem augments—fast, clean, and distraction-free.
             </span>
           </p>
 
@@ -114,11 +114,6 @@
               <span data-i18n-zh>安全與隱私承諾</span>
               <span data-i18n-en>Safety &amp; Privacy</span>
             </a>
-          </div>
-
-          <div class="hero-meta reveal reveal-delay-3">
-            <span data-i18n-zh>單雙積分 420 · 彈性積分 440 · 隨機單中 450 · 大混戰 2400</span>
-            <span data-i18n-en>Ranked Solo 420 · Flex 440 · ARAM 450 · Mayhem 2400</span>
           </div>
         </div>
       </section>
@@ -294,14 +289,14 @@
       <section id="capabilities" class="section">
         <div class="container">
           <div class="section-head reveal">
-            <span class="section-kicker">Architecture &amp; Capabilities</span>
+            <span class="section-kicker">Core Features</span>
             <h2 class="section-title">
-              <span data-i18n-zh>為實戰決策而造的六大核心模組</span>
-              <span data-i18n-en>Six precision modules built for pre-match clarity</span>
+              <span data-i18n-zh>進場前真正用得到的六件事</span>
+              <span data-i18n-en>Six essentials for every match</span>
             </h2>
             <p class="section-desc">
-              <span data-i18n-zh>所有推薦引擎皆以純函式與版本化規則運行於本機，資料來源、樣本數與適用版本透明可稽核，絕不以黑盒或假統計誤導決策。</span>
-              <span data-i18n-en>Every recommendation engine runs locally as deterministic pure functions over versioned data—fully auditable by patch, sample size, and source.</span>
+              <span data-i18n-zh>少了複雜術語與雜亂數據，打開軟體就能快速找到適合這場對局的選擇與玩法。</span>
+              <span data-i18n-en>Skip the clutter and jargon—get clear, practical guidance tailored to the match in front of you.</span>
             </p>
           </div>
 
@@ -315,18 +310,30 @@
                 </svg>
               </div>
               <h3>
-                <span data-i18n-zh>情境感知 5v5 選角與順位動態權重</span>
-                <span data-i18n-en>Context-Aware 5v5 Draft &amp; Pick-Order Weighting</span>
+                <span data-i18n-zh>更聰明的選角與陣容建議</span>
+                <span data-i18n-en>Smarter Draft &amp; Team Comp Picks</span>
               </h3>
               <p>
-                <span data-i18n-zh>透過 5×5 全局最大機率配對自動推斷敵方分路與搖擺位，依 1–5 樓選角順位動態調整先手盲選安全度（排除已禁天敵）與後手康特權重，並整合隊伍物／魔傷結構、硬控場、前排坦度與個人熟練度，提供多個具理由的候選英雄。</span>
-                <span data-i18n-en>Infers enemy lane assignments via 5x5 global probability matching, dynamically shifts blind-pick safety (excluding banned counters) vs counter-pick weights across pick orders 1–5, and balances team damage mix, hard CC, frontline, and personal proficiency.</span>
+                <span data-i18n-zh>自動判斷對手可能走的分路與搖擺位，根據你是先選還是後選調整推薦方向。幫你兼顧團隊缺什麼傷害、控制或前排，同時參考你平常最擅長的英雄。</span>
+                <span data-i18n-en>Spots enemy flex picks and likely lanes, adapting recommendations for blind picks vs counter picks while balancing team damage, crowd control, frontline, and your personal favorites.</span>
               </p>
               <div class="pill-list">
-                <span class="micro-pill is-gold">5×5 Role Inference</span>
-                <span class="micro-pill">Pick-Order 1–5</span>
-                <span class="micro-pill">Blind-Pick Risk</span>
-                <span class="micro-pill">Personal Proficiency</span>
+                <span class="micro-pill is-gold">
+                  <span data-i18n-zh>分路判斷</span>
+                  <span data-i18n-en>Role Read</span>
+                </span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>先後手建議</span>
+                  <span data-i18n-en>Pick Order</span>
+                </span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>陣容互補</span>
+                  <span data-i18n-en>Team Synergy</span>
+                </span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>常用英雄</span>
+                  <span data-i18n-en>Your Pool</span>
+                </span>
               </div>
             </article>
 
@@ -338,16 +345,22 @@
                 </svg>
               </div>
               <h3>
-                <span data-i18n-zh>173 英雄五大滿編知識庫</span>
-                <span data-i18n-en>100% 173-Champion Knowledge Base</span>
+                <span data-i18n-zh>出裝、連招與對線重點</span>
+                <span data-i18n-en>Builds, Combos &amp; Laning Guides</span>
               </h3>
               <p>
-                <span data-i18n-zh>全數綁定 Data Dragon 技能指紋：多流派六格出裝（內建互斥群組檢核）、合法 4×18 技能矩陣、381 套情境連招、操作技巧卡與 164 組五路對位指南。單角改版只精準標記受影響規則。</span>
-                <span data-i18n-en>Bound to Data Dragon ability fingerprints: multi-playstyle 6-slot builds with mutual-exclusion validation, legal 4x18 skill matrices, 381 combos, pro tips, and 164 lane playbooks with per-champion patch invalidation.</span>
+                <span data-i18n-zh>收錄各英雄的多套出裝路線、技能加點順序、圖示化連招教學與對線技巧，搭配最新改版動態，快速掌握這隻角色怎麼玩、遇到誰該注意什麼。</span>
+                <span data-i18n-en>Explore situational build paths, leveling orders, visual combo chains, and matchup tips alongside the latest patch changes—so every champion feels immediately familiar.</span>
               </p>
               <div class="pill-list">
-                <span class="micro-pill">Item Conflict Check</span>
-                <span class="micro-pill">Patch Notes Parser</span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>多流派出裝</span>
+                  <span data-i18n-en>Multi-Builds</span>
+                </span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>版本改動</span>
+                  <span data-i18n-en>Patch Changes</span>
+                </span>
               </div>
             </article>
 
@@ -359,16 +372,22 @@
                 </svg>
               </div>
               <h3>
-                <span data-i18n-zh>ARAM 官方平衡係數與板凳池</span>
-                <span data-i18n-en>ARAM Balance Modifiers &amp; Bench Pool</span>
+                <span data-i18n-zh>ARAM 平衡與板凳比較</span>
+                <span data-i18n-en>ARAM Balance &amp; Bench Picks</span>
               </h3>
               <p>
-                <span data-i18n-zh>完整收錄 173 名英雄嚎哭深淵官方造成傷害／承受傷害／治療／護盾／極速增減幅，直接連動板凳評分與紅綠徽章；Map 12 裝備與 SR 道具組完全雙地圖隔離互不覆蓋。</span>
-                <span data-i18n-en>Includes official Howling Abyss damage, taken, healing, shielding, and haste modifiers for all 173 champions—driving bench swap rankings with strict Map 11 SR vs Map 12 HA item-set isolation.</span>
+                <span data-i18n-zh>在嚎哭深淵直接看到每隻英雄的傷害、承傷、治療與技能加速調整，輕鬆比較手上角色和板凳英雄哪隻更強、更適合這場陣容，也能切換敵方特殊出裝流派重新評估。</span>
+                <span data-i18n-en>See each champion's Howling Abyss buff and nerf modifiers right on the screen, compare bench swaps effortlessly, and adjust for off-meta enemy builds like AP Malphite.</span>
               </p>
               <div class="pill-list">
-                <span class="micro-pill is-emerald">173 Buff / Nerf %</span>
-                <span class="micro-pill">Map 12 Isolation</span>
+                <span class="micro-pill is-emerald">
+                  <span data-i18n-zh>增減幅標記</span>
+                  <span data-i18n-en>Buff / Nerf</span>
+                </span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>板凳比較</span>
+                  <span data-i18n-en>Bench Compare</span>
+                </span>
               </div>
             </article>
 
@@ -379,18 +398,30 @@
                 </svg>
               </div>
               <h3>
-                <span data-i18n-zh>大混戰 2400 四維度增幅相容引擎</span>
-                <span data-i18n-en>Mayhem 2400 4-Way Augment Synergy Engine</span>
+                <span data-i18n-zh>大混戰增幅搭配與避雷</span>
+                <span data-i18n-en>Mayhem Augments &amp; Trap Alerts</span>
               </h3>
               <p>
-                <span data-i18n-zh>針對 244 項 KIWI 官方繁中增幅（91 項深度精校＋全量結構萃取），同時評估「英雄流派 × 依傷害類型過濾的變裝裝備 × 敵方風箏／前排陣容 × 多顆互斥衝突」，並配備對局中自動鎖定的賽前離線 4 顆連攜模擬器。</span>
-                <span data-i18n-en>Evaluates all 244 KIWI augments across four dimensions—champion playstyle, damage-type-filtered item synergies, enemy comp threats, and multi-augment conflicts—with an offline 4-augment simulator that locks automatically once a match starts.</span>
+                <span data-i18n-zh>不只列出強勢增幅，還會根據你的流派與對手陣容提醒哪些搭配超強、哪些千萬別選，並依流派自動調整推薦裝備，賽前就能先試配看看最佳組合。</span>
+                <span data-i18n-en>Goes beyond tier lists—highlights strong synergies, flags anti-synergy traps based on your playstyle and enemy comp, and adapts recommended items as you experiment before queueing.</span>
               </p>
               <div class="pill-list">
-                <span class="micro-pill is-gold">244 KIWI Augments</span>
-                <span class="micro-pill">Style-Filtered Items</span>
-                <span class="micro-pill">Anti-Synergy Trap Alert</span>
-                <span class="micro-pill">In-Game Lockout</span>
+                <span class="micro-pill is-gold">
+                  <span data-i18n-zh>增幅搭配</span>
+                  <span data-i18n-en>Synergies</span>
+                </span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>連動出裝</span>
+                  <span data-i18n-en>Item Adjust</span>
+                </span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>避雷提醒</span>
+                  <span data-i18n-en>Trap Alerts</span>
+                </span>
+                <span class="micro-pill">
+                  <span data-i18n-zh>組合模擬</span>
+                  <span data-i18n-en>Loadout Sim</span>
+                </span>
               </div>
             </article>
 
@@ -403,12 +434,12 @@
                 </svg>
               </div>
               <h3>
-                <span data-i18n-zh>選用本機 LCU 同步與一鍵診斷</span>
-                <span data-i18n-en>Opt-In Local LCU Sync &amp; Diagnostics</span>
+                <span data-i18n-zh>一鍵同步符文、雙招與出裝</span>
+                <span data-i18n-en>One-Click Rune, Spell &amp; Build Import</span>
               </h3>
               <p>
-                <span data-i18n-zh>預設關閉，僅在使用者主動開啟或點擊匯入時連線 127.0.0.1：同步選角／板凳狀態、依 D/F 閃現偏好匯入符文與雙招、雙地圖匯入商店道具組，並內建 6 項唯讀連線健康診斷。</span>
-                <span data-i18n-en>Disabled by default; when explicitly enabled by the player, connects locally over 127.0.0.1 to sync picks/bench, import runes, D/F Flash spells, and dual-map item sets, backed by a 6-step read-only diagnostic panel.</span>
+                <span data-i18n-zh>搭配遊戲客戶端自動帶入雙方選角狀態，選好角色後一鍵匯入符文、召喚師技能（支援 D/F 閃現習慣）與遊戲內商店推薦裝，省去手忙腳亂設定的時間。</span>
+                <span data-i18n-en>Optionally syncs with your client during champ select and imports runes, summoner spells (respecting D/F Flash preference), and in-game shop builds in a single click.</span>
               </p>
             </article>
 
@@ -421,12 +452,12 @@
                 </svg>
               </div>
               <h3>
-                <span data-i18n-zh>嚴格隔離之授權統計與防洩漏回測</span>
-                <span data-i18n-en>Strict Authorized Statistics &amp; Temporal Backtesting</span>
+                <span data-i18n-zh>賽後復盤與個人英雄池統計</span>
+                <span data-i18n-en>Post-Match Review &amp; Champion Pool</span>
               </h3>
               <p>
-                <span data-i18n-zh>區分 14 伺服器、4 種模式、牌位與版本切片，採用經驗貝氏收縮、Wilson 95% 信賴區間與防未來資料洩漏的跨版本 RMSE 回測（<code>audit:backtest</code>）；賽後復盤整合 Match-v5 出裝時間軸與 <code>ITEM_UNDO</code> 復原處理。</span>
-                <span data-i18n-en>Strictly isolates regions, queues, tiers, and patches using Empirical Bayes shrinkage, Wilson 95% CIs, and anti-leakage cross-patch RMSE backtesting; post-match review parses Match-v5 timelines with accurate ITEM_UNDO rollback.</span>
+                <span data-i18n-zh>依模式分開整理你的歷史戰績、常用英雄表現與對局出裝時間軸，幫你快速回顧每場的經濟節奏與購買順序，慢慢打磨出最適合自己的英雄池。</span>
+                <span data-i18n-en>Tracks your match history, best champions by mode, and item purchase timelines—making it easy to review your pacing and sharpen your go-to pool over time.</span>
               </p>
             </article>
           </div>
@@ -461,13 +492,13 @@
                 <ul class="check-list">
                   <li>
                     <span class="check-dot">✓</span>
-                    <span data-i18n-zh>65 名高頻分歧英雄專屬多流派配置，全 173 名通過 Map 12 零非法裝檢核</span>
-                    <span data-i18n-en>65 curated multi-playstyle ARAM champions; all 173 verified zero Map 11 illegal items</span>
+                    <span data-i18n-zh>針對熱門分歧英雄提供多套流派玩法與對應裝備建議</span>
+                    <span data-i18n-en>Multiple tailored build styles for versatile champions</span>
                   </li>
                   <li>
                     <span class="check-dot">✓</span>
-                    <span data-i18n-zh>雙地圖道具組隔離（SR vs HA），一鍵匯入絕不覆蓋你的積分商店配置</span>
-                    <span data-i18n-en>Dual-map SR vs HA item-set isolation never overwrites your Ranked shop pages</span>
+                    <span data-i18n-zh>隨機單中與召喚峽谷各自獨立配置，不會互相蓋掉商店頁</span>
+                    <span data-i18n-en>Separate ARAM and Ranked item setups that never clash</span>
                   </li>
                 </ul>
               </div>
@@ -495,13 +526,13 @@
                 <ul class="check-list">
                   <li>
                     <span class="check-dot">✓</span>
-                    <span data-i18n-zh>收錄全 244 項官方 KIWI 繁中增幅與本地 SHA-256 驗證 PNG 圖示</span>
-                    <span data-i18n-en>All 244 official KIWI augments bundled with SHA-256 verified local PNG icons</span>
+                    <span data-i18n-zh>完整收錄所有增幅圖示與效果說明，支援快速搜尋與分類篩選</span>
+                    <span data-i18n-en>Browse every augment with icons, clear effects, search, and tier filters</span>
                   </li>
                   <li>
                     <span class="check-dot">✓</span>
-                    <span data-i18n-zh>恪守合規原則：遊戲進場後自動鎖定離線增幅模擬器，僅限賽前研究</span>
-                    <span data-i18n-en>Strict compliance: offline augment simulator locks automatically during live games</span>
+                    <span data-i18n-zh>賽前自由試配不同組合，進場對戰後自動切換為純查閱模式</span>
+                    <span data-i18n-en>Experiment freely pre-match; stays strictly fair during live games</span>
                   </li>
                 </ul>
               </div>
@@ -650,8 +681,8 @@
             <span data-i18n-en>Ready for a clearer pre-match workflow?</span>
           </h2>
           <p>
-            <span data-i18n-zh>免安裝 Windows x64 可攜版，內建 16.24.1 官方離線靜態素材、244 項增幅圖示與 173 名英雄完整知識庫，下載即開即用。</span>
-            <span data-i18n-en>Portable Windows x64 build bundled with verified 16.24.1 static assets, 244 augment icons, and complete 173-champion guides—ready right out of the box.</span>
+            <span data-i18n-zh>免安裝 Windows 可攜版，內建完整官方圖示、連招與出裝攻略，下載即開即用。</span>
+            <span data-i18n-en>Portable Windows build with built-in icons, combos, and build guides—ready right out of the box.</span>
           </p>
           <div class="cta-row" style="margin-top: 0;">
             <a class="btn btn-primary" href="https://github.com/Raven03115/atlas-draft-site/releases">
