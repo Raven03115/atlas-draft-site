@@ -42,8 +42,8 @@
             <span data-i18n-en>Deep Dive</span>
           </a>
           <a href="#compliance">
-            <span data-i18n-zh>合規架構</span>
-            <span data-i18n-en>Compliance</span>
+            <span data-i18n-zh>安心承諾</span>
+            <span data-i18n-en>Safety</span>
           </a>
           <a href="./privacy.html">
             <span data-i18n-zh>隱私權</span>
@@ -111,8 +111,8 @@
               <span data-i18n-en>Explore Live UI</span>
             </a>
             <a class="btn" href="#compliance">
-              <span data-i18n-zh>Riot 合規邊界</span>
-              <span data-i18n-en>Riot Compliance</span>
+              <span data-i18n-zh>安全與隱私承諾</span>
+              <span data-i18n-en>Safety &amp; Privacy</span>
             </a>
           </div>
 
@@ -553,112 +553,89 @@
       </section>
 
       <!-- ================================================================
-           COMPLIANCE & ARCHITECTURE
+           PLAYER TRUST & FAIR PLAY (CONCISE, NO JARGON)
            ================================================================ -->
       <section id="compliance" class="section">
         <div class="container">
           <div class="section-head reveal">
-            <span class="section-kicker">Compliance &amp; Integrity</span>
+            <span class="section-kicker">Safe &amp; Transparent</span>
             <h2 class="section-title">
-              <span data-i18n-zh>透明、可驗證的 Riot Games 合規邊界</span>
-              <span data-i18n-en>Transparent, verifiable Riot Games compliance</span>
+              <span data-i18n-zh>安心使用，決策權永遠在你</span>
+              <span data-i18n-en>Built to be safe, fair &amp; private</span>
             </h2>
             <p class="section-desc">
-              <span data-i18n-zh>從資料管線到本機客戶端互動，Atlas Draft 在設計第一天即將公平競技、玩家主導權與隱私保護寫入不可違反的架構紅線。</span>
-              <span data-i18n-en>Fair play, player agency, and lobby privacy are enforced at the architectural level from day one.</span>
+              <span data-i18n-zh>專注於賽前研究與賽後復盤，不打擾遊戲體驗、不碰觸你的帳號隱私。</span>
+              <span data-i18n-en>Focused purely on pre-match planning and post-match review—respecting fair play and your privacy.</span>
             </p>
           </div>
 
-          <div class="compliance-grid">
-            <div class="compliance-card is-allow reveal">
-              <div class="compliance-head">
-                <span class="compliance-badge">COMMITMENTS</span>
-                <h3>
-                  <span data-i18n-zh>我們堅持做到的原則</span>
-                  <span data-i18n-en>What Atlas Draft Enforces</span>
-                </h3>
+          <div class="bento-grid">
+            <article class="bento-card span-6 reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
               </div>
-              <ul class="compliance-list">
-                <li>
-                  <span class="mark-ok">✓</span>
-                  <div>
-                    <span data-i18n-zh><strong>免費與零干擾：</strong>完整功能免費提供，無付費牆、無賭博元素、無廣告或第三方追蹤器注入。</span>
-                    <span data-i18n-en><strong>Free &amp; Ad-Free:</strong> Full feature set provided free of charge with zero paywalls, betting, or third-party ad trackers.</span>
-                  </div>
-                </li>
-                <li>
-                  <span class="mark-ok">✓</span>
-                  <div>
-                    <span data-i18n-zh><strong>嚴守大廳匿名性：</strong>選角連線僅讀取英雄 ID、分路、板凳與禁用；所有他人的 PUUID、Summoner ID 與名稱即時丟棄。唯一讀取身分為本機登入者自身 Riot ID（<code>current-summoner</code>），僅供同步個人戰績。</span>
-                    <span data-i18n-en><strong>Strict Lobby Anonymity:</strong> Champ-select reads champion IDs, roles, bench, and bans only—discarding all teammate/opponent identities immediately. Only the logged-in user's own Riot ID (<code>current-summoner</code>) is read for personal history sync.</span>
-                  </div>
-                </li>
-                <li>
-                  <span class="mark-ok">✓</span>
-                  <div>
-                    <span data-i18n-zh><strong>金鑰與資料安全隔離：</strong>公開版本之 Riot Production API Key 僅存於後端彙總伺服器，絕不內嵌於桌面安裝包；本機個人金鑰以 Windows DPAPI（<code>safeStorage</code>）加密儲存。</span>
-                    <span data-i18n-en><strong>Key Isolation:</strong> Production API keys reside strictly server-side for aggregated snapshots and are never embedded in desktop binaries; personal keys are encrypted locally via Windows DPAPI.</span>
-                  </div>
-                </li>
-                <li>
-                  <span class="mark-ok">✓</span>
-                  <div>
-                    <span data-i18n-zh><strong>合法官方靜態來源：</strong>使用 Riot Data Dragon、官方公告、Riot 託管 League Wiki（CC BY-SA 4.0）與 CommunityDragon 公開資源，並嚴格遵守官方 Rate Limit 與 429 Retry-After。</span>
-                    <span data-i18n-en><strong>Authorized Sources Only:</strong> Built on Riot Data Dragon, official patch notes, Riot-hosted League Wiki (CC BY-SA 4.0), and CommunityDragon static assets, honoring all API rate-limit headers and 429 backoff.</span>
-                  </div>
-                </li>
-              </ul>
-            </div>
+              <h3>
+                <span data-i18n-zh>符合公平競技規範</span>
+                <span data-i18n-en>Fair-Play First</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>不讀取遊戲記憶體、不自動選角鎖角、不在對戰中提供即時提示；只提供透明的多選項參考，決定永遠由你做出。</span>
+                <span data-i18n-en>No memory reading, no automated picks or locks, and no live in-game coaching—only explainable options you choose from.</span>
+              </p>
+            </article>
 
-            <div class="compliance-card is-forbid reveal reveal-delay-1">
-              <div class="compliance-head">
-                <span class="compliance-badge">HARD BOUNDARIES</span>
-                <h3>
-                  <span data-i18n-zh>我們絕不跨越的紅線</span>
-                  <span data-i18n-en>What Atlas Draft Never Does</span>
-                </h3>
+            <article class="bento-card span-6 reveal reveal-delay-1">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
               </div>
-              <ul class="compliance-list">
-                <li>
-                  <span class="mark-no">✕</span>
-                  <div>
-                    <span data-i18n-zh><strong>不自動化選角或對戰操作：</strong>絕不自動選角、自動 Ban 角、自動鎖定英雄或執行任何對局內操作；符文／召喚師技能／道具組匯入預設關閉，須由玩家主動觸發或啟用。</span>
-                    <span data-i18n-en><strong>No Automated Picks or Gameplay:</strong> Never auto-picks, auto-bans, auto-locks champions, or performs in-game actions. Rune, spell, and item-set imports are opt-in and default off.</span>
-                  </div>
-                </li>
-                <li>
-                  <span class="mark-no">✕</span>
-                  <div>
-                    <span data-i18n-zh><strong>不提供即時對戰戰術指令：</strong>不連線 Live Client Data API（Port 2999）追蹤敵方技能冷卻、預測隱藏資訊或下達即時擊殺指示；對局進行中亦自動鎖定大混戰模擬器。</span>
-                    <span data-i18n-en><strong>No Live In-Game Tactical Coaching:</strong> Never tracks enemy cooldowns, predicts hidden game state, or issues real-time commands; offline simulators lock automatically while a match is running.</span>
-                  </div>
-                </li>
-                <li>
-                  <span class="mark-no">✕</span>
-                  <div>
-                    <span data-i18n-zh><strong>不觸碰記憶體與反作弊：</strong>絕不讀取遊戲記憶體、不注入 DLL、不攔截或修改網路封包，完全不干擾 Riot Vanguard。</span>
-                    <span data-i18n-en><strong>Zero Memory or Vanguard Interference:</strong> Never reads game memory, injects DLLs, intercepts packets, or modifies game binaries.</span>
-                  </div>
-                </li>
-                <li>
-                  <span class="mark-no">✕</span>
-                  <div>
-                    <span data-i18n-zh><strong>不爬取商業統計網站或偽造數據：</strong>絕不抓取 OP.GG、U.GG、LoLalytics 等未授權頁面；合法全服統計未載入前明確顯示「待接入」，絕不以假勝率充數。</span>
-                    <span data-i18n-en><strong>No Scraping or Fabricated Stats:</strong> Never scrapes third-party stat sites or fabricates win rates when authorized statistical snapshots are not loaded.</span>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </div>
+              <h3>
+                <span data-i18n-zh>隱私留在你電腦</span>
+                <span data-i18n-en>Private by Design</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>不要求 Riot 帳號密碼、不追蹤任何其他玩家資訊；偏好設定與個人紀錄只儲存在你的 Windows 本機。</span>
+                <span data-i18n-en>No Riot passwords required and zero tracking of other players. Settings and personal history stay on your local PC.</span>
+              </p>
+            </article>
 
-          <div class="reviewer-box reveal">
-            <div class="reviewer-box-head">
-              <span class="reviewer-label">For Riot Games Developer Portal Reviewers</span>
-              <span class="micro-pill">V0.8.2 · Windows Desktop</span>
-            </div>
-            <p>
-              Atlas Draft is a free Windows desktop pre-match draft, matchup, ARAM, and Mayhem research companion built with Electron, React, TypeScript, and local SQLite. It preserves player agency by displaying multiple explainable options with source provenance rather than dictating or automating choices. Local loopback LCU integration is strictly opt-in, discards all other players' summoner identifiers, never reads memory, and locks offline simulation during active matches. See our <a href="./privacy.html" style="color: var(--champagne); border-bottom: 1px solid rgba(216,188,130,0.4);">Privacy Policy</a> and <a href="./terms.html" style="color: var(--champagne); border-bottom: 1px solid rgba(216,188,130,0.4);">Terms of Service</a> for full disclosures.
-            </p>
+            <article class="bento-card span-6 reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3>
+                <span data-i18n-zh>完整免費、無廣告</span>
+                <span data-i18n-en>Completely Free &amp; Clean</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>沒有訂閱付費牆、沒有彈窗廣告、沒有背景遙測，打開就是純粹乾淨的選角工作台。</span>
+                <span data-i18n-en>No paywalls, no intrusive ads, and no background telemetry—just a fast, distraction-free companion.</span>
+              </p>
+            </article>
+
+            <article class="bento-card span-6 reveal reveal-delay-1">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+              </div>
+              <h3>
+                <span data-i18n-zh>資料來源透明</span>
+                <span data-i18n-en>Verified Data Sources</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>英雄、技能、裝備與版本改動皆來自官方靜態資料，完整技術與授權細節已整理於隱私權政策與服務條款。</span>
+                <span data-i18n-en>Champions, items, abilities, and patch changes use official static assets. Full details live in our Privacy Policy and Terms.</span>
+              </p>
+            </article>
           </div>
         </div>
       </section>
