@@ -1,100 +1,729 @@
 <!doctype html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" data-lang="zh">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Atlas Draft — Windows Draft &amp; Matchup Companion</title>
+    <meta
+      name="description"
+      content="Atlas Draft — Windows x64 League of Legends pre-match draft, matchup strategy, ARAM balance &amp; Mayhem augment companion."
+    />
+    <title>Atlas Draft — 情境感知選角、對位與大混戰策略工作台</title>
+    <link rel="icon" type="image/png" href="./assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header>
-      <div class="container nav">
-        <div class="brand">Atlas <b>Draft</b></div>
+    <div class="ambient-bg" aria-hidden="true"></div>
+    <div class="ambient-grid" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html" aria-label="Atlas Draft Home">
+          <img class="brand-mark" src="./assets/icon.png" alt="Atlas Draft Emblem" width="28" height="28" />
+          <span class="brand-name"><strong>Atlas</strong> <span>Draft</span></span>
+        </a>
+
         <nav class="nav-links" aria-label="Primary Navigation">
-          <a href="#features">功能特色</a>
-          <a href="#compliance">合規原則</a>
-          <a href="./privacy.html">隱私權政策 (Privacy)</a>
-          <a href="./terms.html">服務條款 (Terms)</a>
+          <a href="#preview">
+            <span data-i18n-zh>實機畫面</span>
+            <span data-i18n-en>Preview</span>
+          </a>
+          <a href="#capabilities">
+            <span data-i18n-zh>核心能力</span>
+            <span data-i18n-en>Capabilities</span>
+          </a>
+          <a href="#walkthrough">
+            <span data-i18n-zh>深入解析</span>
+            <span data-i18n-en>Deep Dive</span>
+          </a>
+          <a href="#compliance">
+            <span data-i18n-zh>合規架構</span>
+            <span data-i18n-en>Compliance</span>
+          </a>
+          <a href="./privacy.html">
+            <span data-i18n-zh>隱私權</span>
+            <span data-i18n-en>Privacy</span>
+          </a>
+          <a href="./terms.html">
+            <span data-i18n-zh>條款</span>
+            <span data-i18n-en>Terms</span>
+          </a>
         </nav>
+
+        <div class="nav-actions">
+          <div class="lang-toggle" role="group" aria-label="Language Switcher">
+            <button type="button" class="lang-btn is-active" data-set-lang="zh" aria-pressed="true">繁中</button>
+            <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a class="nav-cta" href="https://github.com/Raven03115/atlas-draft-site/releases">
+            <span data-i18n-zh>下載</span>
+            <span data-i18n-en>Download</span>
+          </a>
+        </div>
       </div>
     </header>
 
-    <main class="container">
+    <main>
+      <!-- ================================================================
+           HERO
+           ================================================================ -->
       <section class="hero">
-        <span class="pill">Windows x64 免費桌面工具 · V0.8.2 · SR 420/440 · ARAM 450 · Mayhem 2400</span>
-        <h1>Atlas Draft — 情境感知選角、出裝與對線攻略助手</h1>
-        <p class="subtitle">
-          結合 Riot Games 官方 Data Dragon 繁體中文素材、官方版本更新公告、ARAM 官方平衡係數（CC BY-SA）與合法授權 Match-v5 統計架構，在賽前選角與離線演練階段提供多流派六格出裝、4×18 技能加點、173 名英雄專屬連招與機制攻略、164 組五路對位指南，以及嚎哭深淵／大混戰 244 項增幅四維度評估。
-        </p>
-        <p class="subtitle">
-          <strong>For Riot Reviewer:</strong> Atlas Draft (V0.8.2) is a free, Windows desktop pre-match draft &amp; strategy companion for League of Legends (Summoner's Rift Ranked Solo/Duo &amp; Flex, ARAM, and ARAM: Mayhem). It preserves player agency with explainable multi-option recommendations, never automates champion picks/locks, never reads game memory, never unmasks anonymous lobby players, and locks its offline Mayhem simulator during live games so no real-time tactical coaching occurs.
-        </p>
-        <div class="cta-row">
-          <a class="btn primary" href="https://github.com/Raven03115/atlas-draft-site/releases">下載 Windows 可攜版（GitHub Releases）</a>
-          <a class="btn" href="./privacy.html">查看隱私權政策</a>
-          <a class="btn" href="./terms.html">查看服務條款</a>
+        <div class="container">
+          <div class="eyebrow reveal">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n-zh>Windows x64 免費桌面工作台</span>
+            <span data-i18n-en>Free Windows x64 Desktop Companion</span>
+            <span class="eyebrow-sep">·</span>
+            <span class="eyebrow-ver">V0.8.2 · 16.24.1</span>
+          </div>
+
+          <h1 class="hero-title reveal reveal-delay-1">
+            <span data-i18n-zh>每一場選角與出裝，<br />都建基於<span class="accent-serif">清晰證據</span>。</span>
+            <span data-i18n-en>Every draft &amp; build decision,<br />backed by <span class="accent-serif">clear evidence</span>.</span>
+          </h1>
+
+          <p class="hero-lead reveal reveal-delay-2">
+            <span data-i18n-zh>
+              專為《英雄聯盟》打造的極簡本機賽前策略工作台。整合全 173 名英雄機制、專屬連招、六格多流派出裝、官方版本改動，以及隨機單中官方平衡係數與大混戰 244 項增幅四維度評估——零廣告、零雲端延遲，決策權始終在你手中。
+            </span>
+            <span data-i18n-en>
+              A minimalist local pre-match strategy workbench for League of Legends. Unifying 173-champion mechanics, illustrated combos, multi-playstyle builds, official patch notes, ARAM balance modifiers, and a 4-way Mayhem augment engine—zero ads, zero cloud latency, full player agency.
+            </span>
+          </p>
+
+          <div class="cta-row reveal reveal-delay-3">
+            <a class="btn btn-primary" href="https://github.com/Raven03115/atlas-draft-site/releases">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span data-i18n-zh>取得 Windows 可攜版</span>
+              <span data-i18n-en>Download Windows Portable</span>
+            </a>
+            <a class="btn" href="#preview">
+              <span data-i18n-zh>檢視實機介面</span>
+              <span data-i18n-en>Explore Live UI</span>
+            </a>
+            <a class="btn" href="#compliance">
+              <span data-i18n-zh>Riot 合規邊界</span>
+              <span data-i18n-en>Riot Compliance</span>
+            </a>
+          </div>
+
+          <div class="hero-meta reveal reveal-delay-3">
+            <span data-i18n-zh>單雙積分 420 · 彈性積分 440 · 隨機單中 450 · 大混戰 2400</span>
+            <span data-i18n-en>Ranked Solo 420 · Flex 440 · ARAM 450 · Mayhem 2400</span>
+          </div>
         </div>
       </section>
 
-      <section id="features" class="grid">
-        <article class="card">
-          <h3>情境感知選角與禁用建議</h3>
-          <p>
-            依我方與敵方陣容傷害結構（物理／魔法）、前排坦度、硬控場與突進威脅，評估全分路候選英雄、5×5 敵方分路推斷、順位感知盲選風險與禁用目標；支援個人熟練標記，提供多個有理由的選項而非替玩家鎖角。
-          </p>
-        </article>
-        <article class="card">
-          <h3>多流派六格出裝、連招與 4×18 技能矩陣</h3>
-          <p>
-            全 173 名英雄涵蓋專屬多流派六格出裝、合法 1–18 級水平技能升級矩陣、381 套圖示化情境連招、操作技巧卡與裝備互斥檢查；整合官方版本更新公告自動解析與 164 組五路方向性對位攻略。
-          </p>
-        </article>
-        <article class="card">
-          <h3>隨機單中 ARAM（450）與大混戰（2400）</h3>
-          <p>
-            支援 Map 12 專屬裝備／雪球技能、全 173 名英雄官方 ARAM 平衡增減幅（Buff/Nerf %）、板凳比較池、敵方流派假設切換，以及 244 項 KIWI 官方繁中增幅四維度相容／反協同／依流派過濾變裝與賽前離線模擬器（對局中自動鎖定）。
-          </p>
-        </article>
-        <article class="card">
-          <h3>嚴格隔離之授權統計與跨版本回測</h3>
-          <p>
-            嚴格隔離伺服器地區、模式（420 / 440 / 450 / 2400）、牌位與遊戲版本，採經驗貝氏收縮、Wilson 95% 信賴區間與防未來資料洩漏回測。取得合法全服授權資料集前不啟用假統計，絕不爬取第三方網站。
-          </p>
-        </article>
+      <!-- ================================================================
+           INTERACTIVE LIVE SCREENSHOT STAGE
+           ================================================================ -->
+      <section id="preview" class="stage-section">
+        <div class="container">
+          <div class="stage-tabs reveal" role="tablist" aria-label="Application Screen Previews">
+            <button
+              type="button"
+              class="stage-tab is-active"
+              role="tab"
+              aria-selected="true"
+              data-win-title="Atlas Draft V0.8.2 — 召喚峽谷 5v5 選角助手"
+              data-title-zh="召喚峽谷 5v5 選角與陣容分析"
+              data-desc-zh="即時計算 5×5 敵方分路推斷、隊伍傷害／控制結構、對位預覽與 4×18 技能升級矩陣。"
+              data-title-en="Summoner's Rift 5v5 Draft Cockpit"
+              data-desc-en="Real-time 5x5 enemy role inference, damage/CC composition diagnostics, lane matchup preview, and legal 4x18 skill matrices."
+            >
+              <span class="tab-num">01</span>
+              <span data-i18n-zh>5v5 選角助手</span>
+              <span data-i18n-en>5v5 Draft</span>
+            </button>
+
+            <button
+              type="button"
+              class="stage-tab"
+              role="tab"
+              aria-selected="false"
+              data-win-title="Atlas Draft V0.8.2 — 隨機單中 ARAM（Map 12）"
+              data-title-zh="ARAM 官方平衡係數與板凳比較"
+              data-desc-zh="完整顯示 173 名英雄嚎哭深淵官方 Buff/Nerf %、板凳評分排序與敵方特殊流派覆寫。"
+              data-title-en="ARAM Official Balance &amp; Bench Pool"
+              data-desc-en="Displays official Howling Abyss Buff/Nerf % modifiers for all 173 champions, bench swap scoring, and enemy build-style overrides."
+            >
+              <span class="tab-num">02</span>
+              <span data-i18n-zh>ARAM 平衡與板凳</span>
+              <span data-i18n-en>ARAM Balance</span>
+            </button>
+
+            <button
+              type="button"
+              class="stage-tab"
+              role="tab"
+              aria-selected="false"
+              data-win-title="Atlas Draft V0.8.2 — 大混戰（2400）增幅四維度引擎"
+              data-title-zh="大混戰 244 項增幅四維度評估"
+              data-desc-zh="結合流派傷害類型過濾變裝裝備（例如純 AP 寶石手套自動排除純 AD 蒐集者）、敵陣風箏警示與互斥偵測。"
+              data-title-en="Mayhem 244-Augment 4-Way Evaluator"
+              data-desc-en="Filters build-adjusting items strictly by active playstyle damage type, warns against kiting comps, and detects mutually exclusive augments."
+            >
+              <span class="tab-num">03</span>
+              <span data-i18n-zh>大混戰增幅引擎</span>
+              <span data-i18n-en>Mayhem Augments</span>
+            </button>
+
+            <button
+              type="button"
+              class="stage-tab"
+              role="tab"
+              aria-selected="false"
+              data-win-title="Atlas Draft V0.8.2 — 英雄資料庫霧化詳情視窗"
+              data-title-zh="全 173 英雄連招、技巧與平衡詳情"
+              data-desc-zh="圖示化步驟連招（紅標普攻 A ＋ 召喚師技能）、操作技巧卡、官方版本改動與 ARAM 平衡係數一頁總覽。"
+              data-title-en="173-Champion Illustrated Combos &amp; Patch Details"
+              data-desc-en="Visual combo chains with official ability icons, red basic-attack badges, pro mechanics tips, patch notes, and ARAM modifiers in one frosted modal."
+            >
+              <span class="tab-num">04</span>
+              <span data-i18n-zh>英雄連招詳情</span>
+              <span data-i18n-en>Hero Combos</span>
+            </button>
+          </div>
+
+          <div class="stage-frame-wrap reveal reveal-delay-1">
+            <div class="stage-window">
+              <div class="stage-bar">
+                <div class="stage-bar-left">
+                  <img class="stage-bar-icon" src="./assets/icon.png" alt="" width="16" height="16" />
+                  <span id="stage-window-title">Atlas Draft V0.8.2 — 召喚峽谷 5v5 選角助手</span>
+                </div>
+                <div class="stage-bar-controls">
+                  <span class="stage-zoom-hint">
+                    <span data-i18n-zh>點擊畫面放大檢視</span>
+                    <span data-i18n-en>Click screen to enlarge</span>
+                  </span>
+                </div>
+              </div>
+
+              <div id="stage-viewport" class="stage-viewport" title="Click to inspect full resolution">
+                <div class="stage-slide is-active">
+                  <img src="./assets/shot-sr-draft.png" alt="Atlas Draft Summoner's Rift 5v5 Draft Cockpit" />
+                </div>
+                <div class="stage-slide">
+                  <img src="./assets/shot-aram-balance.png" alt="Atlas Draft ARAM Official Balance Modifiers and Bench Pool" loading="lazy" />
+                </div>
+                <div class="stage-slide">
+                  <img src="./assets/shot-mayhem.png" alt="Atlas Draft ARAM Mayhem 244 Augment 4-Way Engine" loading="lazy" />
+                </div>
+                <div class="stage-slide">
+                  <img src="./assets/shot-hero-modal.png" alt="Atlas Draft Frosted Hero Detail Modal with Illustrated Combos" loading="lazy" />
+                </div>
+              </div>
+
+              <div class="stage-caption-bar">
+                <div class="stage-caption-text">
+                  <span data-i18n-zh>
+                    <strong id="stage-cap-title-zh">召喚峽谷 5v5 選角與陣容分析</strong>
+                    <span id="stage-cap-body-zh">即時計算 5×5 敵方分路推斷、隊伍傷害／控制結構、對位預覽與 4×18 技能升級矩陣。</span>
+                  </span>
+                  <span data-i18n-en>
+                    <strong id="stage-cap-title-en">Summoner's Rift 5v5 Draft Cockpit</strong>
+                    <span id="stage-cap-body-en">Real-time 5x5 enemy role inference, damage/CC composition diagnostics, lane matchup preview, and legal 4x18 skill matrices.</span>
+                  </span>
+                </div>
+                <button type="button" id="stage-zoom-btn" class="stage-zoom-btn">
+                  <span data-i18n-zh>全螢幕預覽</span>
+                  <span data-i18n-en>Inspect Full Res</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section id="compliance" class="legal-box">
-        <h2>Riot Games 合規與安全邊界（Compliance &amp; Architecture）</h2>
-        <ul>
-          <li><span class="tag-green">免費開放：</span>本工具提供完整免費版本，無付費牆、無賭博或第三方廣告注入。</li>
-          <li><span class="tag-green">保護匿名玩家：</span>選角連線僅讀取英雄 ID、分路、板凳英雄與禁用資訊，立即丟棄所有隊友或敵人的帳號名稱、PUUID 與 Summoner ID；唯一讀取身分為登入者本人 Riot ID（<code>GET /lol-summoner/v1/current-summoner</code>），僅供本人選擇同步個人戰績。</li>
-          <li><span class="tag-green">金鑰安全隔離：</span>公開版本之 Riot Production API Key 僅存放於後端統計彙總伺服器，絕不內嵌於桌面安裝包；本機個人模式則以 Windows DPAPI 加密保存。</li>
-          <li><span class="tag-green">合法資料來源：</span>僅使用 Riot Data Dragon、官方公告、Riot 託管官方 League Wiki（CC BY-SA）與 CommunityDragon 公開靜態資源，不爬取 OP.GG、U.GG、LoLalytics 等商業統計站。</li>
-          <li><span class="tag-gold">不自動化對戰與鎖角：</span>不讀取遊戲記憶體、不竄改遊戲檔案、不自動選角或鎖定英雄；符文、召喚師技能（依 D/F 閃現偏好）與 SR/HA 雙地圖道具組僅於使用者主動點擊或明確開啟設定時匯入，且對戰進行中不提供即時戰術提示並自動鎖定離線模擬器。</li>
-        </ul>
+      <!-- ================================================================
+           METRICS STRIP
+           ================================================================ -->
+      <section class="container">
+        <div class="metrics-strip reveal">
+          <div class="metric-cell">
+            <div class="metric-val" data-count="173" data-suffix="/173">173<span class="unit">/173</span></div>
+            <div class="metric-label">
+              <span data-i18n-zh>全英雄五大知識庫滿覆蓋</span>
+              <span data-i18n-en>Full Champion Coverage</span>
+            </div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val" data-count="381" data-suffix="+">381<span class="unit">+</span></div>
+            <div class="metric-label">
+              <span data-i18n-zh>圖示化情境連招教學</span>
+              <span data-i18n-en>Illustrated Combos</span>
+            </div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val" data-count="164">164</div>
+            <div class="metric-label">
+              <span data-i18n-zh>五路方向性對位攻略</span>
+              <span data-i18n-en>Lane Matchup Guides</span>
+            </div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val" data-count="244">244</div>
+            <div class="metric-label">
+              <span data-i18n-zh>大混戰 KIWI 官方繁中增幅</span>
+              <span data-i18n-en>Mayhem KIWI Augments</span>
+            </div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val" data-count="1185">1185</div>
+            <div class="metric-label">
+              <span data-i18n-zh>16.24.1 核驗生效規則數</span>
+              <span data-i18n-en>Verified Patch Rules</span>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section id="download" class="legal-box">
-        <h2>下載與聯絡（Official Distribution）</h2>
-        <p>
-          官方靜態網站：<a href="https://raven03115.github.io/atlas-draft-site/">https://raven03115.github.io/atlas-draft-site/</a><br />
-          Windows 可攜版下載：<a href="https://github.com/Raven03115/atlas-draft-site/releases">https://github.com/Raven03115/atlas-draft-site/releases</a>
-        </p>
+      <!-- ================================================================
+           BENTO CAPABILITIES
+           ================================================================ -->
+      <section id="capabilities" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">Architecture &amp; Capabilities</span>
+            <h2 class="section-title">
+              <span data-i18n-zh>為實戰決策而造的六大核心模組</span>
+              <span data-i18n-en>Six precision modules built for pre-match clarity</span>
+            </h2>
+            <p class="section-desc">
+              <span data-i18n-zh>所有推薦引擎皆以純函式與版本化規則運行於本機，資料來源、樣本數與適用版本透明可稽核，絕不以黑盒或假統計誤導決策。</span>
+              <span data-i18n-en>Every recommendation engine runs locally as deterministic pure functions over versioned data—fully auditable by patch, sample size, and source.</span>
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <article class="bento-card span-7 reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg>
+              </div>
+              <h3>
+                <span data-i18n-zh>情境感知 5v5 選角與順位動態權重</span>
+                <span data-i18n-en>Context-Aware 5v5 Draft &amp; Pick-Order Weighting</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>透過 5×5 全局最大機率配對自動推斷敵方分路與搖擺位，依 1–5 樓選角順位動態調整先手盲選安全度（排除已禁天敵）與後手康特權重，並整合隊伍物／魔傷結構、硬控場、前排坦度與個人熟練度，提供多個具理由的候選英雄。</span>
+                <span data-i18n-en>Infers enemy lane assignments via 5x5 global probability matching, dynamically shifts blind-pick safety (excluding banned counters) vs counter-pick weights across pick orders 1–5, and balances team damage mix, hard CC, frontline, and personal proficiency.</span>
+              </p>
+              <div class="pill-list">
+                <span class="micro-pill is-gold">5×5 Role Inference</span>
+                <span class="micro-pill">Pick-Order 1–5</span>
+                <span class="micro-pill">Blind-Pick Risk</span>
+                <span class="micro-pill">Personal Proficiency</span>
+              </div>
+            </article>
+
+            <article class="bento-card span-5 reveal reveal-delay-1">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 20h9" />
+                  <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                </svg>
+              </div>
+              <h3>
+                <span data-i18n-zh>173 英雄五大滿編知識庫</span>
+                <span data-i18n-en>100% 173-Champion Knowledge Base</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>全數綁定 Data Dragon 技能指紋：多流派六格出裝（內建互斥群組檢核）、合法 4×18 技能矩陣、381 套情境連招、操作技巧卡與 164 組五路對位指南。單角改版只精準標記受影響規則。</span>
+                <span data-i18n-en>Bound to Data Dragon ability fingerprints: multi-playstyle 6-slot builds with mutual-exclusion validation, legal 4x18 skill matrices, 381 combos, pro tips, and 164 lane playbooks with per-champion patch invalidation.</span>
+              </p>
+              <div class="pill-list">
+                <span class="micro-pill">Item Conflict Check</span>
+                <span class="micro-pill">Patch Notes Parser</span>
+              </div>
+            </article>
+
+            <article class="bento-card span-5 reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3v18" />
+                  <path d="m19 9-7 7-7-7" />
+                </svg>
+              </div>
+              <h3>
+                <span data-i18n-zh>ARAM 官方平衡係數與板凳池</span>
+                <span data-i18n-en>ARAM Balance Modifiers &amp; Bench Pool</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>完整收錄 173 名英雄嚎哭深淵官方造成傷害／承受傷害／治療／護盾／極速增減幅，直接連動板凳評分與紅綠徽章；Map 12 裝備與 SR 道具組完全雙地圖隔離互不覆蓋。</span>
+                <span data-i18n-en>Includes official Howling Abyss damage, taken, healing, shielding, and haste modifiers for all 173 champions—driving bench swap rankings with strict Map 11 SR vs Map 12 HA item-set isolation.</span>
+              </p>
+              <div class="pill-list">
+                <span class="micro-pill is-emerald">173 Buff / Nerf %</span>
+                <span class="micro-pill">Map 12 Isolation</span>
+              </div>
+            </article>
+
+            <article class="bento-card span-7 reveal reveal-delay-1">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </div>
+              <h3>
+                <span data-i18n-zh>大混戰 2400 四維度增幅相容引擎</span>
+                <span data-i18n-en>Mayhem 2400 4-Way Augment Synergy Engine</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>針對 244 項 KIWI 官方繁中增幅（91 項深度精校＋全量結構萃取），同時評估「英雄流派 × 依傷害類型過濾的變裝裝備 × 敵方風箏／前排陣容 × 多顆互斥衝突」，並配備對局中自動鎖定的賽前離線 4 顆連攜模擬器。</span>
+                <span data-i18n-en>Evaluates all 244 KIWI augments across four dimensions—champion playstyle, damage-type-filtered item synergies, enemy comp threats, and multi-augment conflicts—with an offline 4-augment simulator that locks automatically once a match starts.</span>
+              </p>
+              <div class="pill-list">
+                <span class="micro-pill is-gold">244 KIWI Augments</span>
+                <span class="micro-pill">Style-Filtered Items</span>
+                <span class="micro-pill">Anti-Synergy Trap Alert</span>
+                <span class="micro-pill">In-Game Lockout</span>
+              </div>
+            </article>
+
+            <article class="bento-card span-6 reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <h3>
+                <span data-i18n-zh>選用本機 LCU 同步與一鍵診斷</span>
+                <span data-i18n-en>Opt-In Local LCU Sync &amp; Diagnostics</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>預設關閉，僅在使用者主動開啟或點擊匯入時連線 127.0.0.1：同步選角／板凳狀態、依 D/F 閃現偏好匯入符文與雙招、雙地圖匯入商店道具組，並內建 6 項唯讀連線健康診斷。</span>
+                <span data-i18n-en>Disabled by default; when explicitly enabled by the player, connects locally over 127.0.0.1 to sync picks/bench, import runes, D/F Flash spells, and dual-map item sets, backed by a 6-step read-only diagnostic panel.</span>
+              </p>
+            </article>
+
+            <article class="bento-card span-6 reveal reveal-delay-1">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                </svg>
+              </div>
+              <h3>
+                <span data-i18n-zh>嚴格隔離之授權統計與防洩漏回測</span>
+                <span data-i18n-en>Strict Authorized Statistics &amp; Temporal Backtesting</span>
+              </h3>
+              <p>
+                <span data-i18n-zh>區分 14 伺服器、4 種模式、牌位與版本切片，採用經驗貝氏收縮、Wilson 95% 信賴區間與防未來資料洩漏的跨版本 RMSE 回測（<code>audit:backtest</code>）；賽後復盤整合 Match-v5 出裝時間軸與 <code>ITEM_UNDO</code> 復原處理。</span>
+                <span data-i18n-en>Strictly isolates regions, queues, tiers, and patches using Empirical Bayes shrinkage, Wilson 95% CIs, and anti-leakage cross-patch RMSE backtesting; post-match review parses Match-v5 timelines with accurate ITEM_UNDO rollback.</span>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           EDITORIAL DEEP-DIVE WALKTHROUGH
+           ================================================================ -->
+      <section id="walkthrough" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">Precision Craft</span>
+            <h2 class="section-title">
+              <span data-i18n-zh>每個細節，皆為減少資訊噪音</span>
+              <span data-i18n-en>Every detail engineered to eliminate noise</span>
+            </h2>
+          </div>
+
+          <div class="showcase-list">
+            <div class="showcase-row reveal">
+              <div class="showcase-copy">
+                <span class="section-kicker">01 · Howling Abyss</span>
+                <h3>
+                  <span data-i18n-zh>一眼看穿 ARAM 官方隱藏加減幅</span>
+                  <span data-i18n-en>See official ARAM modifiers at a glance</span>
+                </h3>
+                <p>
+                  <span data-i18n-zh>嚎哭深淵的英雄強度深受官方平衡係數影響。Atlas Draft 將全 173 名英雄的傷害、承傷、治療、護盾與極速係數化為精簡紅／綠標籤，直接融入我方／敵方陣容與板凳換角評分，並允許針對敵方特殊流派（如純 AP 墨菲特、AP 凱莎）即時重算防裝建議。</span>
+                  <span data-i18n-en>Champion balance in Howling Abyss hinges on mode-specific modifiers. Atlas Draft surfaces damage, taken, healing, shield, and haste percentages directly on rosters and bench swap cards, while letting you override enemy playstyles (e.g., Full AP Malphite) to recalibrate builds instantly.</span>
+                </p>
+                <ul class="check-list">
+                  <li>
+                    <span class="check-dot">✓</span>
+                    <span data-i18n-zh>65 名高頻分歧英雄專屬多流派配置，全 173 名通過 Map 12 零非法裝檢核</span>
+                    <span data-i18n-en>65 curated multi-playstyle ARAM champions; all 173 verified zero Map 11 illegal items</span>
+                  </li>
+                  <li>
+                    <span class="check-dot">✓</span>
+                    <span data-i18n-zh>雙地圖道具組隔離（SR vs HA），一鍵匯入絕不覆蓋你的積分商店配置</span>
+                    <span data-i18n-en>Dual-map SR vs HA item-set isolation never overwrites your Ranked shop pages</span>
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="showcase-media"
+                data-lightbox-src="./assets/shot-aram-balance.png"
+                data-lightbox-title="ARAM 官方平衡係數與板凳比較"
+                data-lightbox-en="ARAM Official Balance Modifiers &amp; Bench Comparison"
+              >
+                <img src="./assets/shot-aram-balance.png" alt="ARAM Balance and Bench Comparison UI" loading="lazy" />
+              </div>
+            </div>
+
+            <div class="showcase-row is-reverse reveal">
+              <div class="showcase-copy">
+                <span class="section-kicker">02 · Mayhem 2400</span>
+                <h3>
+                  <span data-i18n-zh>不只推強增幅，更幫你避開流派陷阱</span>
+                  <span data-i18n-en>Beyond tier lists—catch anti-synergies before picking</span>
+                </h3>
+                <p>
+                  <span data-i18n-zh>在大混戰中，單看增幅強度往往會踩雷。Atlas Draft 同時考量你的當前流派、已模擬增幅與敵方陣容：純 AP 流派選「寶石手套」只會推薦「無盡之刃／黯影之炎」而隱藏純 AD「蒐集者」；仰賴大絕開戰的英雄選「基本功夫」或面對三遠程風箏選近身獻祭增幅時，立即標示避雷原因。</span>
+                  <span data-i18n-en>Raw augment rankings often mislead. Atlas Draft cross-checks your active playstyle, selected augments, and enemy range: AP Jeweled Gauntlet surfaces Infinity Edge &amp; Shadowflame while filtering out AD Collector, and flags traps like Back to Basics on ult-reliant champions or melee aura augments into triple poke.</span>
+                </p>
+                <ul class="check-list">
+                  <li>
+                    <span class="check-dot">✓</span>
+                    <span data-i18n-zh>收錄全 244 項官方 KIWI 繁中增幅與本地 SHA-256 驗證 PNG 圖示</span>
+                    <span data-i18n-en>All 244 official KIWI augments bundled with SHA-256 verified local PNG icons</span>
+                  </li>
+                  <li>
+                    <span class="check-dot">✓</span>
+                    <span data-i18n-zh>恪守合規原則：遊戲進場後自動鎖定離線增幅模擬器，僅限賽前研究</span>
+                    <span data-i18n-en>Strict compliance: offline augment simulator locks automatically during live games</span>
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="showcase-media"
+                data-lightbox-src="./assets/shot-mayhem.png"
+                data-lightbox-title="大混戰 244 項增幅四維度評估"
+                data-lightbox-en="Mayhem 244-Augment 4-Way Synergy Engine"
+              >
+                <img src="./assets/shot-mayhem.png" alt="Mayhem 244 Augment 4-Way Evaluator UI" loading="lazy" />
+              </div>
+            </div>
+
+            <div class="showcase-row reveal">
+              <div class="showcase-copy">
+                <span class="section-kicker">03 · Hero Encyclopedia</span>
+                <h3>
+                  <span data-i18n-zh>霧化玻璃詳情視窗，一頁掌握連招與版本脈動</span>
+                  <span data-i18n-en>Frosted hero dossier: combos, tips &amp; patch changes</span>
+                </h3>
+                <p>
+                  <span data-i18n-zh>點擊任一英雄即彈出無干擾霧化詳情視窗：以真實技能圖示與英雄聯盟慣用紅標「A」呈現多套情境連招，整合進階操作細節、官方版本更新公告逐條數值改動，以及嚎哭深淵官方平衡係數。</span>
+                  <span data-i18n-en>Click any champion to open a distraction-free frosted dossier featuring illustrated combo chains with red basic-attack badges, curated mechanics tips, parsed official patch notes, and ARAM balance modifiers in one clean view.</span>
+                </p>
+                <ul class="check-list">
+                  <li>
+                    <span class="check-dot">✓</span>
+                    <span data-i18n-zh>全 173 名英雄皆具 ≥ 2 套情境連招（合計 381 套）與自動去重技能徽章</span>
+                    <span data-i18n-en>All 173 champions include 2+ situational combos (381 total) with de-duplicated skill badges</span>
+                  </li>
+                  <li>
+                    <span class="check-dot">✓</span>
+                    <span data-i18n-zh>一鍵「帶入選角助手」，無縫銜接賽前推演與對位研究</span>
+                    <span data-i18n-en>One-click transfer directly into the Draft Workbench for instant matchup planning</span>
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="showcase-media"
+                data-lightbox-src="./assets/shot-hero-modal.png"
+                data-lightbox-title="英雄霧化詳細介紹與連招教學"
+                data-lightbox-en="Frosted Hero Detail Modal &amp; Illustrated Combos"
+              >
+                <img src="./assets/shot-hero-modal.png" alt="Hero Detail Modal with Combos and ARAM Balance" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           COMPLIANCE & ARCHITECTURE
+           ================================================================ -->
+      <section id="compliance" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">Compliance &amp; Integrity</span>
+            <h2 class="section-title">
+              <span data-i18n-zh>透明、可驗證的 Riot Games 合規邊界</span>
+              <span data-i18n-en>Transparent, verifiable Riot Games compliance</span>
+            </h2>
+            <p class="section-desc">
+              <span data-i18n-zh>從資料管線到本機客戶端互動，Atlas Draft 在設計第一天即將公平競技、玩家主導權與隱私保護寫入不可違反的架構紅線。</span>
+              <span data-i18n-en>Fair play, player agency, and lobby privacy are enforced at the architectural level from day one.</span>
+            </p>
+          </div>
+
+          <div class="compliance-grid">
+            <div class="compliance-card is-allow reveal">
+              <div class="compliance-head">
+                <span class="compliance-badge">COMMITMENTS</span>
+                <h3>
+                  <span data-i18n-zh>我們堅持做到的原則</span>
+                  <span data-i18n-en>What Atlas Draft Enforces</span>
+                </h3>
+              </div>
+              <ul class="compliance-list">
+                <li>
+                  <span class="mark-ok">✓</span>
+                  <div>
+                    <span data-i18n-zh><strong>免費與零干擾：</strong>完整功能免費提供，無付費牆、無賭博元素、無廣告或第三方追蹤器注入。</span>
+                    <span data-i18n-en><strong>Free &amp; Ad-Free:</strong> Full feature set provided free of charge with zero paywalls, betting, or third-party ad trackers.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="mark-ok">✓</span>
+                  <div>
+                    <span data-i18n-zh><strong>嚴守大廳匿名性：</strong>選角連線僅讀取英雄 ID、分路、板凳與禁用；所有他人的 PUUID、Summoner ID 與名稱即時丟棄。唯一讀取身分為本機登入者自身 Riot ID（<code>current-summoner</code>），僅供同步個人戰績。</span>
+                    <span data-i18n-en><strong>Strict Lobby Anonymity:</strong> Champ-select reads champion IDs, roles, bench, and bans only—discarding all teammate/opponent identities immediately. Only the logged-in user's own Riot ID (<code>current-summoner</code>) is read for personal history sync.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="mark-ok">✓</span>
+                  <div>
+                    <span data-i18n-zh><strong>金鑰與資料安全隔離：</strong>公開版本之 Riot Production API Key 僅存於後端彙總伺服器，絕不內嵌於桌面安裝包；本機個人金鑰以 Windows DPAPI（<code>safeStorage</code>）加密儲存。</span>
+                    <span data-i18n-en><strong>Key Isolation:</strong> Production API keys reside strictly server-side for aggregated snapshots and are never embedded in desktop binaries; personal keys are encrypted locally via Windows DPAPI.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="mark-ok">✓</span>
+                  <div>
+                    <span data-i18n-zh><strong>合法官方靜態來源：</strong>使用 Riot Data Dragon、官方公告、Riot 託管 League Wiki（CC BY-SA 4.0）與 CommunityDragon 公開資源，並嚴格遵守官方 Rate Limit 與 429 Retry-After。</span>
+                    <span data-i18n-en><strong>Authorized Sources Only:</strong> Built on Riot Data Dragon, official patch notes, Riot-hosted League Wiki (CC BY-SA 4.0), and CommunityDragon static assets, honoring all API rate-limit headers and 429 backoff.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="compliance-card is-forbid reveal reveal-delay-1">
+              <div class="compliance-head">
+                <span class="compliance-badge">HARD BOUNDARIES</span>
+                <h3>
+                  <span data-i18n-zh>我們絕不跨越的紅線</span>
+                  <span data-i18n-en>What Atlas Draft Never Does</span>
+                </h3>
+              </div>
+              <ul class="compliance-list">
+                <li>
+                  <span class="mark-no">✕</span>
+                  <div>
+                    <span data-i18n-zh><strong>不自動化選角或對戰操作：</strong>絕不自動選角、自動 Ban 角、自動鎖定英雄或執行任何對局內操作；符文／召喚師技能／道具組匯入預設關閉，須由玩家主動觸發或啟用。</span>
+                    <span data-i18n-en><strong>No Automated Picks or Gameplay:</strong> Never auto-picks, auto-bans, auto-locks champions, or performs in-game actions. Rune, spell, and item-set imports are opt-in and default off.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="mark-no">✕</span>
+                  <div>
+                    <span data-i18n-zh><strong>不提供即時對戰戰術指令：</strong>不連線 Live Client Data API（Port 2999）追蹤敵方技能冷卻、預測隱藏資訊或下達即時擊殺指示；對局進行中亦自動鎖定大混戰模擬器。</span>
+                    <span data-i18n-en><strong>No Live In-Game Tactical Coaching:</strong> Never tracks enemy cooldowns, predicts hidden game state, or issues real-time commands; offline simulators lock automatically while a match is running.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="mark-no">✕</span>
+                  <div>
+                    <span data-i18n-zh><strong>不觸碰記憶體與反作弊：</strong>絕不讀取遊戲記憶體、不注入 DLL、不攔截或修改網路封包，完全不干擾 Riot Vanguard。</span>
+                    <span data-i18n-en><strong>Zero Memory or Vanguard Interference:</strong> Never reads game memory, injects DLLs, intercepts packets, or modifies game binaries.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="mark-no">✕</span>
+                  <div>
+                    <span data-i18n-zh><strong>不爬取商業統計網站或偽造數據：</strong>絕不抓取 OP.GG、U.GG、LoLalytics 等未授權頁面；合法全服統計未載入前明確顯示「待接入」，絕不以假勝率充數。</span>
+                    <span data-i18n-en><strong>No Scraping or Fabricated Stats:</strong> Never scrapes third-party stat sites or fabricates win rates when authorized statistical snapshots are not loaded.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="reviewer-box reveal">
+            <div class="reviewer-box-head">
+              <span class="reviewer-label">For Riot Games Developer Portal Reviewers</span>
+              <span class="micro-pill">V0.8.2 · Windows Desktop</span>
+            </div>
+            <p>
+              Atlas Draft is a free Windows desktop pre-match draft, matchup, ARAM, and Mayhem research companion built with Electron, React, TypeScript, and local SQLite. It preserves player agency by displaying multiple explainable options with source provenance rather than dictating or automating choices. Local loopback LCU integration is strictly opt-in, discards all other players' summoner identifiers, never reads memory, and locks offline simulation during active matches. See our <a href="./privacy.html" style="color: var(--champagne); border-bottom: 1px solid rgba(216,188,130,0.4);">Privacy Policy</a> and <a href="./terms.html" style="color: var(--champagne); border-bottom: 1px solid rgba(216,188,130,0.4);">Terms of Service</a> for full disclosures.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           CLOSING CTA
+           ================================================================ -->
+      <section class="container">
+        <div class="closing-cta reveal">
+          <h2>
+            <span data-i18n-zh>準備好開啟更清晰的每一局？</span>
+            <span data-i18n-en>Ready for a clearer pre-match workflow?</span>
+          </h2>
+          <p>
+            <span data-i18n-zh>免安裝 Windows x64 可攜版，內建 16.24.1 官方離線靜態素材、244 項增幅圖示與 173 名英雄完整知識庫，下載即開即用。</span>
+            <span data-i18n-en>Portable Windows x64 build bundled with verified 16.24.1 static assets, 244 augment icons, and complete 173-champion guides—ready right out of the box.</span>
+          </p>
+          <div class="cta-row" style="margin-top: 0;">
+            <a class="btn btn-primary" href="https://github.com/Raven03115/atlas-draft-site/releases">
+              <span data-i18n-zh>前往 GitHub Releases 下載</span>
+              <span data-i18n-en>View GitHub Releases</span>
+            </a>
+            <a class="btn" href="./privacy.html">
+              <span data-i18n-zh>閱讀隱私權政策</span>
+              <span data-i18n-en>Read Privacy Policy</span>
+            </a>
+          </div>
+        </div>
       </section>
     </main>
 
-    <footer>
-      <div class="container">
-        <div class="footer-links">
-          <a href="./index.html">首頁 Home</a>
-          <a href="./privacy.html">隱私權政策 Privacy Policy</a>
-          <a href="./terms.html">服務條款 Terms of Service</a>
-          <span>Contact: 70535765+Raven03115@users.noreply.github.com</span>
+    <!-- ================================================================
+         LIGHTBOX MODAL
+         ================================================================ -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot Fullscreen Preview">
+      <div class="lightbox-inner">
+        <div class="lightbox-head">
+          <span id="lightbox-title" class="lightbox-title">Atlas Draft</span>
+          <button type="button" id="lightbox-close" class="lightbox-close">Esc · 關閉</button>
         </div>
-        <p>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="Atlas Draft Full Resolution Preview" />
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <a class="brand" href="./index.html">
+            <img class="brand-mark" src="./assets/icon.png" alt="" width="24" height="24" />
+            <span class="brand-name"><strong>Atlas</strong> <span>Draft</span></span>
+          </a>
+          <div class="footer-links">
+            <a href="./index.html">Home</a>
+            <a href="./privacy.html">Privacy Policy</a>
+            <a href="./terms.html">Terms of Service</a>
+            <a href="https://github.com/Raven03115/atlas-draft-site/issues">Support &amp; Issues</a>
+            <span>70535765+Raven03115@users.noreply.github.com</span>
+          </div>
+        </div>
+        <p class="footer-disclaimer">
           Atlas Draft isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
         </p>
       </div>
     </footer>
+
+    <script src="./app.js" defer></script>
   </body>
 </html>

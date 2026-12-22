@@ -1,65 +1,121 @@
 <!doctype html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" data-lang="zh">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy — Atlas Draft</title>
+    <link rel="icon" type="image/png" href="./assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header>
-      <div class="container nav">
-        <div class="brand">Atlas <b>Draft</b></div>
+    <div class="ambient-bg" aria-hidden="true"></div>
+    <div class="ambient-grid" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html" aria-label="Atlas Draft Home">
+          <img class="brand-mark" src="./assets/icon.png" alt="Atlas Draft Emblem" width="28" height="28" />
+          <span class="brand-name"><strong>Atlas</strong> <span>Draft</span></span>
+        </a>
         <nav class="nav-links" aria-label="Primary Navigation">
-          <a href="./index.html">首頁</a>
-          <a href="./privacy.html">隱私權政策</a>
-          <a href="./terms.html">服務條款</a>
+          <a href="./index.html"><span data-i18n-zh>首頁</span><span data-i18n-en>Home</span></a>
+          <a href="./privacy.html" aria-current="page"><span data-i18n-zh>隱私權政策</span><span data-i18n-en>Privacy Policy</span></a>
+          <a href="./terms.html"><span data-i18n-zh>服務條款</span><span data-i18n-en>Terms of Service</span></a>
         </nav>
+        <div class="nav-actions">
+          <div class="lang-toggle" role="group" aria-label="Language Switcher">
+            <button type="button" class="lang-btn is-active" data-set-lang="zh" aria-pressed="true">繁中</button>
+            <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
       </div>
     </header>
 
     <main class="container">
-      <section class="hero">
-        <span class="pill">Privacy Policy / 隱私權政策</span>
-        <h1>Atlas Draft 隱私權政策</h1>
-        <p class="subtitle">最後更新：2026-12-23</p>
+      <section class="legal-hero reveal">
+        <span class="section-kicker">Legal Documentation · Privacy</span>
+        <h1>
+          <span data-i18n-zh>Atlas Draft 隱私權政策</span>
+          <span data-i18n-en>Atlas Draft Privacy Policy</span>
+        </h1>
+        <div class="legal-meta">Last Updated: 2026-12-23 · Effective for Atlas Draft V0.8.2+</div>
       </section>
 
-      <section class="legal-box">
-        <h2>1. 資料蒐集範圍（Data We Do and Do Not Collect）</h2>
-        <ul>
-          <li><strong>不蒐集 Riot 帳號密碼：</strong>本軟體絕不要求輸入、亦不會儲存任何 Riot 帳號密碼或登入憑證。</li>
-          <li><strong>不追蹤匿名對局玩家：</strong>連線本機遊戲客戶端（LCU）時，僅讀取當前對戰階段、已選英雄 ID、板凳英雄 ID、禁用英雄 ID 與自身分配位置；所有隊友及對手之 Summoner ID、PUUID 與玩家名稱皆於本機即時丟棄，不寫入磁碟亦不上傳。唯一讀取之身分為使用者本機已登入之自身 Riot ID（<code>GET /lol-summoner/v1/current-summoner</code>），僅供自動同步個人歷史戰績。</li>
-          <li><strong>本機偏好、草稿與賽後復盤：</strong>地區、模式（單雙 420 / 彈性 440 / ARAM 450 / 大混戰 2400）、牌位篩選、常用英雄標記、賽前草稿與使用者主動查詢之本人 Match-v5 戰績／時間軸快取皆僅儲存於使用者本機電腦（Windows 使用者資料目錄）。</li>
-          <li><strong>個人 API 金鑰（僅限個人測試模式）：</strong>若使用者自行輸入個人 Riot API Key，僅透過 Windows DPAPI（Electron <code>safeStorage</code>）加密存於本機，且僅用於向官方 <code>*.api.riotgames.com</code> 端點發出請求。</li>
-        </ul>
-      </section>
+      <div class="legal-stack">
+        <section class="legal-card reveal">
+          <h2>
+            <span data-i18n-zh>1. 資料蒐集與本機處理範圍</span>
+            <span data-i18n-en>1. Data We Do and Do Not Collect</span>
+          </h2>
+          <ul>
+            <li>
+              <span data-i18n-zh><strong>不蒐集 Riot 帳號密碼：</strong>本軟體絕不要求輸入、亦不會儲存任何 Riot 帳號密碼或登入憑證。</span>
+              <span data-i18n-en><strong>No Riot Credentials:</strong> Atlas Draft never asks for, reads, or stores any Riot account password or login credentials.</span>
+            </li>
+            <li>
+              <span data-i18n-zh><strong>不追蹤匿名對局玩家：</strong>連線本機遊戲客戶端（LCU，<code>127.0.0.1</code>）時，僅讀取當前對戰階段、已選英雄 ID、板凳英雄 ID、禁用英雄 ID 與自身分配位置；所有隊友及對手之 Summoner ID、PUUID 與玩家名稱皆於本機即時丟棄，不寫入磁碟亦不上傳。唯一讀取之身分為使用者本機已登入之自身 Riot ID（<code>GET /lol-summoner/v1/current-summoner</code>），僅供自動同步個人歷史戰績。</span>
+              <span data-i18n-en><strong>Strict Lobby Anonymity:</strong> When opted into local LCU sync (<code>127.0.0.1</code>), Atlas Draft reads only gameflow phase, champion IDs, bench champion IDs, bans, and assigned role. All teammate and opponent Summoner IDs, PUUIDs, and display names are discarded immediately in memory. Only the logged-in user's own Riot ID (<code>GET /lol-summoner/v1/current-summoner</code>) is read to sync their personal match history.</span>
+            </li>
+            <li>
+              <span data-i18n-zh><strong>本機偏好、草稿與賽後復盤：</strong>地區、模式（單雙 420 / 彈性 440 / ARAM 450 / 大混戰 2400）、牌位篩選、常用英雄標記、賽前草稿與使用者主動查詢之本人 Match-v5 戰績／時間軸快取皆僅儲存於使用者本機電腦（Windows 使用者資料目錄）。</span>
+              <span data-i18n-en><strong>Local-Only Storage:</strong> Preferences (region, queue 420/440/450/2400, rank tier, favorite champions), pre-match drafts, and user-initiated personal Match-v5 summaries/timelines are stored strictly locally in the Windows user data directory.</span>
+            </li>
+            <li>
+              <span data-i18n-zh><strong>個人 API 金鑰（僅限個人測試模式）：</strong>若使用者自行輸入個人 Riot API Key，僅透過 Windows DPAPI（Electron <code>safeStorage</code>）加密存於本機，且僅用於向官方 <code>*.api.riotgames.com</code> 端點發出 HTTPS 請求。</span>
+              <span data-i18n-en><strong>Personal API Keys:</strong> Any personal Riot API key entered by the user is encrypted locally using Windows DPAPI (Electron <code>safeStorage</code>) and transmitted exclusively to official <code>*.api.riotgames.com</code> HTTPS endpoints.</span>
+            </li>
+          </ul>
+        </section>
 
-      <section class="legal-box">
-        <h2>2. 公開統計與第三方分享（Aggregated Statistics &amp; Third-Party Sharing）</h2>
-        <p>
-          區域與全球版本統計皆由經授權之 Riot Match-v5 對戰去重彙總產生，僅保留英雄／對位／搭配層級的匿名統計數字（場次與勝場數），不包含任何個人可識別資訊。本軟體不販售資料，亦不接入任何第三方廣告追蹤器。
-        </p>
-      </section>
+        <section class="legal-card reveal">
+          <h2>
+            <span data-i18n-zh>2. 公開彙總統計與第三方分享</span>
+            <span data-i18n-en>2. Aggregated Statistics &amp; Third-Party Sharing</span>
+          </h2>
+          <p>
+            <span data-i18n-zh>區域與全球版本統計皆由經授權之 Riot Match-v5 對戰去重彙總產生，僅保留英雄／對位／搭配層級的匿名統計數字（場次與勝場數），不包含任何個人可識別資訊。本軟體不販售資料、不建立雲端使用者追蹤檔案，亦不接入任何第三方廣告或遙測追蹤器。</span>
+            <span data-i18n-en>Regional and global meta statistics are computed from deduplicated, authorized Riot Match-v5 matches and retain only anonymized champion/matchup aggregates (games and wins) with zero personally identifiable information. Atlas Draft never sells data, builds user profiles, or embeds third-party advertising or analytics trackers.</span>
+          </p>
+        </section>
 
-      <section class="legal-box">
-        <h2>3. 聯絡方式（Contact）</h2>
-        <p>
-          若對本隱私權政策或資料處理有任何疑問，請透過 GitHub Issues（<a href="https://github.com/Raven03115/atlas-draft-site/issues">atlas-draft-site/issues</a>）或信箱 <code>70535765+Raven03115@users.noreply.github.com</code> 聯繫。
-        </p>
-      </section>
+        <section class="legal-card reveal">
+          <h2>
+            <span data-i18n-zh>3. 資料刪除與聯絡方式</span>
+            <span data-i18n-en>3. Data Deletion &amp; Contact</span>
+          </h2>
+          <p>
+            <span data-i18n-zh>由於所有偏好設定與個人快取皆存放於您的 Windows 本機資料目錄，您可以隨時透過應用程式「設定」頁面清除快取，或直接刪除本機資料夾以完全移除資料。若對本政策有任何疑問，請透過 GitHub Issues（<a href="https://github.com/Raven03115/atlas-draft-site/issues">atlas-draft-site/issues</a>）或信箱 <code>70535765+Raven03115@users.noreply.github.com</code> 聯繫。</span>
+            <span data-i18n-en>Because all settings and personal caches live exclusively on your local Windows machine, you may clear them anytime inside Settings or delete the local application data folder. For privacy inquiries, open an issue at <a href="https://github.com/Raven03115/atlas-draft-site/issues">atlas-draft-site/issues</a> or email <code>70535765+Raven03115@users.noreply.github.com</code>.</span>
+          </p>
+        </section>
+      </div>
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <div class="container">
-        <div class="footer-links">
-          <a href="./index.html">首頁 Home</a>
-          <a href="./terms.html">服務條款 Terms of Service</a>
+        <div class="footer-top">
+          <a class="brand" href="./index.html">
+            <img class="brand-mark" src="./assets/icon.png" alt="" width="24" height="24" />
+            <span class="brand-name"><strong>Atlas</strong> <span>Draft</span></span>
+          </a>
+          <div class="footer-links">
+            <a href="./index.html">Home</a>
+            <a href="./terms.html">Terms of Service</a>
+            <a href="https://github.com/Raven03115/atlas-draft-site/issues">Support</a>
+          </div>
         </div>
-        <p>
+        <p class="footer-disclaimer">
           Atlas Draft isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
         </p>
       </div>
     </footer>
+
+    <script src="./app.js" defer></script>
   </body>
 </html>
