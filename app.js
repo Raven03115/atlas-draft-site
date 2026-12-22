@@ -177,4 +177,25 @@
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && lightbox && lightbox.classList.contains('is-open')) closeLightbox()
   })
+
+  // 7. Direct .exe download resolution (points straight to latest binary asset when published; falls back safely instead of 404)
+  const dlLinks = document.querySelectorAll('[data-download-link]')
+  if (dlLinks.length > 0) {
+    const fallbackUrl = 'https://github.com/Raven03115/atlas-draft-site/releases'
+    dlLinks.forEach(a => { a.href = fallbackUrl })
+    fetch('https://api.github.com/repos/Raven03115/atlas-draft-site/releases/latest')
+      .then(r => (r.ok ? r.json() : null))
+      .then(data => {
+        const exe = data && Array.isArray(data.assets)
+          ? data.assets.find(x => typeof x.browser_download_url === 'string' && x.name.toLowerCase().endsWith('.exe'))
+          : null
+        if (exe) {
+          dlLinks.forEach(a => {
+            a.href = exe.browser_download_url
+            a.setAttribute('download', exe.name)
+          })
+        }
+      })
+      .catch(() => {})
+  }
 })()

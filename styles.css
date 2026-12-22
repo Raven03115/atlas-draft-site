@@ -1193,6 +1193,7 @@ code {
 
 .footer-links {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 22px;
 }
@@ -1203,6 +1204,31 @@ code {
 
 .footer-links a:hover {
   color: var(--text);
+}
+
+.footer-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease-out);
+}
+
+.footer-icon-link:hover {
+  background: rgba(255, 255, 255, 0.10);
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.footer-icon-link svg {
+  width: 17px;
+  height: 17px;
 }
 
 .footer-disclaimer {
